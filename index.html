@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather in Your City</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Weather in Your City</h1>
+
+    <form id="search-form">
+      <label for="city" class="sr-only">City name</label>
+      <input id="city" type="text" placeholder="Search a city, e.g. New Delhi" autocomplete="off" required>
+      <button type="submit">Search</button>
+    </form>
+
+    <button id="unit-toggle" type="button">Show °F</button>
+
+    <p id="status" role="status"></p>
+
+    <section id="current" hidden>
+      <h2 id="place"></h2>
+      <p id="temp"></p>
+      <p id="description"></p>
+      <dl>
+        <div><dt>Feels like</dt><dd id="feels"></dd></div>
+        <div><dt>Humidity</dt><dd id="humidity"></dd></div>
+        <div><dt>Wind</dt><dd id="wind"></dd></div>
+      </dl>
+    </section>
+
+    <section id="forecast-section" hidden>
+      <h3>5-day forecast</h3>
+      <ul id="forecast"></ul>
+    </section>
+
+    <footer>Weather data by <a href="https://open-meteo.com/">Open-Meteo.com</a></footer>
+  </main>
+
+  <script src="weather.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
